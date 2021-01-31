@@ -5,6 +5,7 @@ Generate main javascript file.
 ```bash
 ebuild main [options]
 
+# --cleanup:    cleanup after build complete? (true)
 # --source:     set source path (src/index.ts)
 # --outEs:      set output module JS file (index.mjs)
 # --outJs:      set output common JS file (index.js)
