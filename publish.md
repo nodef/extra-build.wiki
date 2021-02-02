@@ -1,4 +1,4 @@
-Publish package to NPM.
+Publish package to NPM, GitHub.
 
 <br>
 
