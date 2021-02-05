@@ -9,6 +9,7 @@ ebuild wiki [options]
 # --sourceDir:       set source directory (src/)
 # --wikiHeader:      set header update (false/light/heavy) (light)
 # --wikiDescription: enable description update from code (true)
+# --wikiDescriptionSymbol: use short or full symbol (short)
 # --wikiDefinition:  enable definition update from code (true)
 # --wikiExample:     enable example update from code (true)
 # --wikiLinks:       enable links update (true)
